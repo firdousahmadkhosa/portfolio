@@ -1,0 +1,5 @@
+# Only works if you create a repo named firdousahmadkhosa.github.io and put this file at its root.
+User-agent: *
+Allow: /
+
+Sitemap: https://firdousahmadkhosa.github.io/portfolio/sitemap.xml

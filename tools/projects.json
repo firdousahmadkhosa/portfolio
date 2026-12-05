@@ -1,0 +1,175 @@
+[
+  {
+    "slug": "datalyticx-media-monitoring",
+    "title": "Datalyticx: multi-tenant AI media monitoring platform",
+    "short": "Datalyticx media monitoring",
+    "kind": "analytics", "kindLabel": "AI and analytics",
+    "client": "Government and enterprise clients in the UAE, Saudi Arabia and Oman",
+    "employer": "Datalyticx.ai", "role": "Senior Full-Stack Developer and Cloud Engineer",
+    "summary": "A multi-tenant platform that monitors news, social, TV, radio and digital channels from one dashboard, with full data isolation for each client organisation.",
+    "metaDescription": "Case study: a multi-tenant AI media monitoring platform on Next.js, Node.js, PostgreSQL and Elasticsearch, built by Firdous Ahmad for Datalyticx.ai.",
+    "paragraphs": [
+      "Datalyticx.ai builds AI-powered customer experience analytics across 135+ languages. This platform lets a client organisation follow coverage across news, social media, TV, radio and digital channels from a single dashboard, without ever seeing another client’s data.",
+      "I own end-to-end delivery of four enterprise analytics products at Datalyticx. On this one I architected the tenant isolation, role-based access control and single sign-on, and built the analytics and reporting modules."
+    ],
+    "highlights": [
+      "Built a multi-tenant platform that monitors news, social, TV, radio and digital channels from a single dashboard, with full data isolation per client organisation.",
+      "Delivered analytics and reporting modules for trend analysis, entity extraction and sentiment scoring across a large-scale Elasticsearch corpus.",
+      "Tuned Elasticsearch query structure, index mappings and shard strategy, cutting average dashboard load time by roughly an order of magnitude.",
+      "Deploy and operate production workloads on AWS using Docker, Nginx and automated CI/CD pipelines."
+    ],
+    "tags": ["React.js", "Next.js", "Node.js", "PostgreSQL", "Elasticsearch", "AWS", "Docker", "Nginx"],
+    "mockups": ["chart", "bars"],
+    "related": ["scad-speech-media-intelligence", "labour-market-observatory", "aifaerp-beyondaio"]
+  },
+  {
+    "slug": "scad-speech-media-intelligence",
+    "title": "SCAD: Arabic and English speech and media intelligence",
+    "short": "SCAD speech intelligence",
+    "kind": "analytics", "kindLabel": "AI and analytics",
+    "client": "Arabic and English customer-interaction analytics",
+    "employer": "Datalyticx.ai", "role": "Senior Full-Stack Developer and Cloud Engineer",
+    "summary": "AI-driven speech and sentiment analytics for multilingual Arabic and English customer interactions, across regional dialects.",
+    "metaDescription": "Case study: AI speech and sentiment analytics for Arabic and English customer conversations, built by Firdous Ahmad with Next.js, Node.js and Elasticsearch.",
+    "paragraphs": [
+      "SCAD analyses customer conversations in Arabic and English, including regional dialects, and turns them into sentiment scores and speaker insight.",
+      "It is one of the four enterprise analytics products I deliver at Datalyticx.ai, and it shares the platform foundations of the others: Next.js, Node.js, Elasticsearch and AWS."
+    ],
+    "highlights": [
+      "Built AI-driven speech and sentiment analytics for multilingual Arabic and English customer interactions across regional dialects.",
+      "Integrated speech-to-text pipelines and AI services for near real-time conversation analytics, speaker insight and sentiment scoring."
+    ],
+    "tags": ["React.js", "Next.js", "Node.js", "Elasticsearch", "AWS", "Speech-to-text", "Sentiment analytics"],
+    "mockups": ["waveform", "chart"],
+    "related": ["voice-analytics-survey", "datalyticx-media-monitoring", "labour-market-observatory"]
+  },
+  {
+    "slug": "labour-market-observatory",
+    "title": "Labour Market Observatory: national job-market analytics",
+    "short": "Labour Market Observatory",
+    "kind": "analytics", "kindLabel": "Government analytics",
+    "client": "Department of Government Enablement, Abu Dhabi",
+    "employer": "Datalyticx.ai", "role": "Senior Full-Stack Developer and Cloud Engineer",
+    "summary": "A national labour-market intelligence platform that analyses millions of job postings from LinkedIn, Indeed and other public sources for government policy planning.",
+    "metaDescription": "Case study: a national labour-market intelligence platform for the Department of Government Enablement, Abu Dhabi, built by Firdous Ahmad.",
+    "paragraphs": [
+      "The Labour Market Observatory gives the Department of Government Enablement in Abu Dhabi a view of the job market: which jobs are in demand, which occupations are emerging, how salaries are moving and which skills matter.",
+      "The platform aggregates millions of job postings from LinkedIn, Indeed and other public sources, and its analytics are used directly in government policy planning."
+    ],
+    "highlights": [
+      "Developed a national labour-market intelligence platform analysing millions of job postings aggregated from LinkedIn, Indeed and other public sources.",
+      "Delivered analytics for job demand, emerging occupations, salary trends, skills intelligence and workforce forecasting, used directly in government policy planning."
+    ],
+    "tags": ["Job demand", "Emerging occupations", "Salary trends", "Skills intelligence", "Workforce forecasting"],
+    "mockups": ["bars", "chart"],
+    "related": ["datalyticx-media-monitoring", "scad-speech-media-intelligence", "voice-analytics-survey"]
+  },
+  {
+    "slug": "voice-analytics-survey",
+    "title": "Voice analytics and multilingual survey platforms",
+    "short": "Voice analytics and surveys",
+    "kind": "analytics", "kindLabel": "AI and analytics",
+    "client": "Airomob and Sohar International Bank (Oman)",
+    "employer": "Datalyticx.ai", "role": "Senior Full-Stack Developer and Cloud Engineer",
+    "summary": "Voice analytics APIs and a multilingual survey platform for enterprise clients, including a regional bank.",
+    "metaDescription": "Case study: voice analytics APIs and a multilingual survey platform for Airomob and Sohar International Bank, built by Firdous Ahmad.",
+    "paragraphs": [
+      "Two products for enterprise clients: a set of voice analytics APIs, and a multilingual survey platform delivered for a regional bank. The clients were Airomob and Sohar International Bank in Oman.",
+      "The voice side turns call recordings into transcripts, keywords and AI insight, and the survey side collects structured feedback and reports on it in real time."
+    ],
+    "highlights": [
+      "Built voice analytics APIs for transcript management, keyword detection and AI insight generation, with dashboards for call quality and agent performance.",
+      "Delivered a multilingual survey platform with dynamic forms, secure distribution, real-time analytics and enterprise reporting for a regional bank."
+    ],
+    "tags": ["Voice analytics", "Transcripts", "Keyword detection", "AI insights", "Surveys", "Real-time analytics"],
+    "mockups": ["waveform", "workspace"],
+    "related": ["scad-speech-media-intelligence", "datalyticx-media-monitoring", "aifaerp-beyondaio"]
+  },
+  {
+    "slug": "aifaerp-beyondaio",
+    "title": "AifaERP and BeyondAIO: multi-tenant ERP SaaS",
+    "short": "AifaERP and BeyondAIO",
+    "kind": "saas", "kindLabel": "Enterprise SaaS",
+    "client": "BeyondAIO and AifaERP SaaS platforms",
+    "employer": "Beyond Technologies", "role": "Team Lead, Senior Full-Stack Developer",
+    "summary": "A multi-tenant ERP covering HR, finance, workflow management and reporting, delivered by a team of eight engineers that I led.",
+    "metaDescription": "Case study: a multi-tenant ERP for HR, finance and workflow on Next.js, Node.js and PostgreSQL, delivered by a team of eight led by Firdous Ahmad.",
+    "paragraphs": [
+      "At Beyond Technologies I led a team of eight engineers delivering the BeyondAIO and AifaERP SaaS platforms, owning architecture, sprint planning and release quality.",
+      "I architected and shipped the multi-tenant ERP on Next.js, Node.js and PostgreSQL, designed its secure REST APIs, and integrated OpenAI, AWS services and payment gateways into production workflows."
+    ],
+    "highlights": [
+      "Architected and shipped a multi-tenant ERP covering HR, finance, workflow management and reporting.",
+      "Designed secure REST APIs and integrated OpenAI, AWS services and payment gateways into production workflows.",
+      "Introduced Docker-based deployments and GitHub Actions CI/CD, replacing manual releases with automated same-day deployments.",
+      "Ran code reviews and mentored junior engineers, raising delivery consistency across the team."
+    ],
+    "tags": ["Next.js", "Node.js", "PostgreSQL", "REST APIs", "OpenAI", "AWS", "Docker", "GitHub Actions"],
+    "mockups": ["workspace", "bars"],
+    "related": ["staffing-crm-recruitment-saas", "datalyticx-media-monitoring", "fintech-logistics-backends"]
+  },
+  {
+    "slug": "staffing-crm-recruitment-saas",
+    "title": "Staffing, CRM and recruitment SaaS on AWS",
+    "short": "Staffing and CRM SaaS",
+    "kind": "saas", "kindLabel": "Enterprise SaaS",
+    "client": "Crunos, StaffingGOC, S-Pro Staffing and Morell CRM",
+    "employer": "Aamanto Technologies Inc.", "role": "AWS Solution Architect and Full-Stack Developer",
+    "summary": "Scalable SaaS applications on AWS for staffing, CRM and recruitment clients, from applicant tracking to payroll and lead management.",
+    "metaDescription": "Case study: staffing, CRM and recruitment SaaS on AWS with React, Next.js, Node.js and GraphQL, built by Firdous Ahmad at Aamanto Technologies.",
+    "paragraphs": [
+      "At Aamanto Technologies I designed and deployed SaaS applications on AWS for four clients: Crunos, StaffingGOC, S-Pro Staffing and Morell CRM.",
+      "The products covered applicant tracking, payroll, scheduling and lead management, with authentication, role-based access control and payment integration."
+    ],
+    "highlights": [
+      "Built full-stack products with React, Next.js, Node.js, GraphQL, PostgreSQL and MongoDB, including applicant tracking, payroll, scheduling and lead management.",
+      "Implemented authentication, role-based access control and payment integration.",
+      "Managed EC2, Route 53, SES, CloudFront, Docker and Nginx infrastructure."
+    ],
+    "tags": ["React", "Next.js", "Node.js", "GraphQL", "PostgreSQL", "MongoDB", "AWS", "Docker", "Nginx"],
+    "mockups": ["workspace", "chart"],
+    "related": ["aifaerp-beyondaio", "fintech-logistics-backends", "tax-automation-backend"]
+  },
+  {
+    "slug": "fintech-logistics-backends",
+    "title": "FinTech and logistics backends: mKhata, Delivery Takers, Daala",
+    "short": "FinTech and logistics backends",
+    "kind": "backend", "kindLabel": "Backend and APIs",
+    "client": "mKhata, Delivery Takers and Daala",
+    "employer": "Techreneur Solutions", "role": "Backend Developer (Node.js)",
+    "summary": "Scalable REST APIs for FinTech and logistics products, with SMS gateways, payments and notifications.",
+    "metaDescription": "Case study: Node.js REST APIs for FinTech and logistics products mKhata, Delivery Takers and Daala, built by Firdous Ahmad at Techreneur Solutions.",
+    "paragraphs": [
+      "At Techreneur Solutions I built the REST APIs behind three products: mKhata, Delivery Takers and Daala.",
+      "I designed the MySQL and MongoDB schemas and integrated SMS gateways, payment services and notification systems."
+    ],
+    "highlights": [
+      "Built scalable REST APIs for FinTech and logistics products.",
+      "Designed MySQL and MongoDB schemas and integrated SMS gateways, payment services and notification systems."
+    ],
+    "tags": ["Node.js", "REST APIs", "MySQL", "MongoDB", "SMS gateways", "Payments", "Notifications"],
+    "mockups": ["chart", "workspace"],
+    "related": ["tax-automation-backend", "staffing-crm-recruitment-saas", "aifaerp-beyondaio"]
+  },
+  {
+    "slug": "tax-automation-backend",
+    "title": "Backend and DevOps for Australian tax-automation software",
+    "short": "Tax-automation backend",
+    "kind": "backend", "kindLabel": "Backend and APIs",
+    "client": "Australian tax-automation software",
+    "employer": "The Calculater", "role": "Senior Backend Developer and DevOps Engineer",
+    "summary": "Backend services in Node.js and Express.js, plus the cloud infrastructure and release automation behind them.",
+    "metaDescription": "Case study: Node.js and Express.js backend services, Docker deployments and CI/CD for Australian tax-automation software, by Firdous Ahmad.",
+    "paragraphs": [
+      "I developed backend services for Australian tax-automation software using Node.js and Express.js.",
+      "I also managed the cloud infrastructure, Docker deployments, Linux servers and CI/CD pipelines, improving deployment reliability and release automation."
+    ],
+    "highlights": [
+      "Developed backend services for Australian tax-automation software using Node.js and Express.js.",
+      "Managed cloud infrastructure, Docker deployments, Linux servers and CI/CD pipelines, improving deployment reliability and release automation."
+    ],
+    "tags": ["Node.js", "Express.js", "Docker", "Linux", "CI/CD", "Cloud infrastructure"],
+    "mockups": ["workspace", "bars"],
+    "related": ["fintech-logistics-backends", "aifaerp-beyondaio", "datalyticx-media-monitoring"]
+  }
+]

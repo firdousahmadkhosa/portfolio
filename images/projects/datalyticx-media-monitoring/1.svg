@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750"><defs>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFCE55"/><stop offset="1" stop-color="#E07C18"/></linearGradient>
+<linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A623" stop-opacity=".45"/><stop offset="1" stop-color="#F5A623" stop-opacity="0"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E07C18" stop-opacity=".35"/><stop offset="1" stop-color="#FFCE55"/></linearGradient>
+<linearGradient id="wf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFCE55"/><stop offset=".5" stop-color="#F5A623"/><stop offset="1" stop-color="#5FD3C4"/></linearGradient></defs>
+<rect width="1200" height="750" fill="#0B121D"/><g transform="translate(33 37.5) scale(2.7)"><rect width="128" height="58" rx="9" fill="#fff" opacity="0.06"/><rect x="10" y="12" width="46" height="6" rx="3" fill="#fff" opacity="0.25"/><rect x="10" y="27" width="70" height="16" rx="4" fill="url(#ln)"/>
+<rect x="146" width="128" height="58" rx="9" fill="#fff" opacity="0.06"/><rect x="156" y="12" width="52" height="6" rx="3" fill="#fff" opacity="0.25"/><rect x="156" y="27" width="54" height="16" rx="4" fill="#F5A623" opacity=".7"/>
+<rect x="292" width="128" height="58" rx="9" fill="#fff" opacity="0.06"/><rect x="302" y="12" width="40" height="6" rx="3" fill="#fff" opacity="0.25"/><rect x="302" y="27" width="62" height="16" rx="4" fill="#5FD3C4" opacity=".65"/>
+<rect y="72" width="270" height="178" rx="10" fill="#fff" opacity="0.06"/><path d="M18 208 L58 176 L98 190 L138 142 L178 158 L218 112 L252 128" fill="none" stroke="url(#ln)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 208 L58 176 L98 190 L138 142 L178 158 L218 112 L252 128 L252 236 L18 236Z" fill="url(#ar)"/><circle cx="218" cy="112" r="4.5" fill="#FFCE55"/>
+<rect x="288" y="72" width="132" height="178" rx="10" fill="#fff" opacity="0.06"/><rect x="300" y="88" width="60" height="6" rx="3" fill="#fff" opacity="0.22"/>
+<rect x="300" y="108" width="108" height="9" rx="4.5" fill="#FFCE55" opacity=".85"/><rect x="300" y="128" width="82" height="9" rx="4.5" fill="#F5A623" opacity=".7"/><rect x="300" y="148" width="94" height="9" rx="4.5" fill="#5FD3C4" opacity=".55"/>
+<rect x="300" y="168" width="58" height="9" rx="4.5" fill="#fff" opacity="0.18"/><rect x="300" y="188" width="72" height="9" rx="4.5" fill="#fff" opacity="0.14"/></g></svg>

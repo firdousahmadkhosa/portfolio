@@ -1,7 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://firdousahmadkhosa.github.io/portfolio/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://firdousahmadkhosa.github.io/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://firdousahmadkhosa.github.io/projects/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://firdousahmadkhosa.github.io/legal.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://firdousahmadkhosa.github.io/projects/datalyticx-media-monitoring/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://firdousahmadkhosa.github.io/projects/scad-speech-media-intelligence/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://firdousahmadkhosa.github.io/projects/labour-market-observatory/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://firdousahmadkhosa.github.io/projects/voice-analytics-survey/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://firdousahmadkhosa.github.io/projects/aifaerp-beyondaio/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://firdousahmadkhosa.github.io/projects/staffing-crm-recruitment-saas/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://firdousahmadkhosa.github.io/projects/fintech-logistics-backends/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://firdousahmadkhosa.github.io/projects/tax-automation-backend/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>

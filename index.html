@@ -35,7 +35,7 @@
 @font-face{font-family:'Plus Jakarta Sans';src:url(fonts/jakarta.woff2) format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
 @font-face{font-family:'Inter';src:url(fonts/inter.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://firdousahmadkhosa.github.io/#website", "url": "https://firdousahmadkhosa.github.io/", "name": "Firdous Ahmad", "inLanguage": "en", "publisher": {"@id": "https://firdousahmadkhosa.github.io/#person"}}, {"@type": "ProfilePage", "@id": "https://firdousahmadkhosa.github.io/#webpage", "url": "https://firdousahmadkhosa.github.io/", "name": "Firdous Ahmad — Senior Full-Stack & AI Engineer, Lahore", "inLanguage": "en", "isPartOf": {"@id": "https://firdousahmadkhosa.github.io/#website"}, "dateModified": "2026-12-02", "mainEntity": {"@id": "https://firdousahmadkhosa.github.io/#person"}}, {"@type": "Person", "@id": "https://firdousahmadkhosa.github.io/#person", "name": "Firdous Ahmad", "jobTitle": "Senior Full-Stack & AI Engineer and Solution Architect", "description": "Senior full-stack and AI engineer in Lahore, Pakistan, open to remote, on-site and relocation. 5+ years building MERN/PERN platforms, RAG/LLM and AWS systems.", "url": "https://firdousahmadkhosa.github.io/", "email": "mailto:firdouskhosa@gmail.com", "telephone": "+923416409993", "address": {"@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK"}, "worksFor": {"@type": "Organization", "name": "Datalyticx.ai"}, "sameAs": ["https://www.linkedin.com/in/firdous-ahmad-979057130/", "https://github.com/firdousahmadkhosa"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "COMSATS University Islamabad"}, {"@type": "CollegeOrUniversity", "name": "NFC Institute of Engineering & Technology"}, {"@type": "EducationalOrganization", "name": "Government College of Technology, Multan"}], "knowsLanguage": ["Urdu", "Saraiki", "English", "Punjabi"], "knowsAbout": ["Full-stack web development", "MERN and PERN stacks", "Next.js", "React", "Node.js", "Python", "FastAPI", "PostgreSQL", "MongoDB", "Elasticsearch", "Amazon Web Services", "Multi-tenant SaaS architecture", "Software solution architecture", "Microservices", "Retrieval-augmented generation", "Large language models", "OpenAI API integration", "Docker and CI/CD"]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://firdousahmadkhosa.github.io/#website", "url": "https://firdousahmadkhosa.github.io/", "name": "Firdous Ahmad", "inLanguage": "en", "publisher": {"@id": "https://firdousahmadkhosa.github.io/#person"}}, {"@type": "ProfilePage", "@id": "https://firdousahmadkhosa.github.io/#webpage", "url": "https://firdousahmadkhosa.github.io/", "name": "Firdous Ahmad — Senior Full-Stack & AI Engineer, Lahore", "inLanguage": "en", "isPartOf": {"@id": "https://firdousahmadkhosa.github.io/#website"}, "dateModified": "2026-12-02", "mainEntity": {"@id": "https://firdousahmadkhosa.github.io/#person"}}, {"@type": "Person", "@id": "https://firdousahmadkhosa.github.io/#person", "name": "Firdous Ahmad", "jobTitle": "Senior Full-Stack & AI Engineer and Solution Architect", "image": "https://firdousahmadkhosa.github.io/firdous-ahmad.jpg", "description": "Senior full-stack and AI engineer in Lahore, Pakistan, open to remote, on-site and relocation. 5+ years building MERN/PERN platforms, RAG/LLM and AWS systems.", "url": "https://firdousahmadkhosa.github.io/", "email": "mailto:firdouskhosa@gmail.com", "telephone": "+923416409993", "address": {"@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK"}, "worksFor": {"@type": "Organization", "name": "Datalyticx.ai"}, "sameAs": ["https://www.linkedin.com/in/firdous-ahmad-979057130/", "https://github.com/firdousahmadkhosa"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "COMSATS University Islamabad"}, {"@type": "CollegeOrUniversity", "name": "NFC Institute of Engineering & Technology"}, {"@type": "EducationalOrganization", "name": "Government College of Technology, Multan"}], "knowsLanguage": ["Urdu", "Saraiki", "English", "Punjabi"], "knowsAbout": ["Full-stack web development", "MERN and PERN stacks", "Next.js", "React", "Node.js", "Python", "FastAPI", "PostgreSQL", "MongoDB", "Elasticsearch", "Amazon Web Services", "Multi-tenant SaaS architecture", "Software solution architecture", "Microservices", "Retrieval-augmented generation", "Large language models", "OpenAI API integration", "Docker and CI/CD"]}]}</script>
 <style>
 /* ============================================================
    PALETTE — Lumenta-inspired: warm gold light on midnight navy
@@ -516,6 +516,11 @@ footer{padding-bottom:100px}
 .proj-more{display:inline-flex;align-items:center;gap:6px;margin-top:20px;font-family:var(--sans);font-weight:700;font-size:14.5px;color:var(--a1);transition:gap .25s}
 .proj-more:hover{gap:10px}
 @media(min-width:940px) and (max-width:1180px){.nav-links a{padding:8px 9px;font-size:14px}.nav-links{gap:1px}}
+
+.canvas.shotwrap{padding:0;background:var(--bg-2)}
+.shotwrap a{display:block}
+.shotwrap img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block}
+.shotwrap img.dg{object-fit:contain;background:#fff}
 </style>
 </head>
 <body>
@@ -589,7 +594,7 @@ footer{padding-bottom:100px}
 
     <div class="card-3d">
       <div class="pcard" id="pcard">
-        <div class="avatar"><img src="logo.jpeg" alt="Firdous Ahmad" width="104" height="104" decoding="async" onerror="this.parentNode.textContent='FA'"></div>
+        <div class="avatar"><img src="firdous-ahmad.jpg" alt="Firdous Ahmad, senior full-stack and AI engineer in Lahore" width="104" height="104" decoding="async" onerror="this.parentNode.textContent='FA'"></div>
         <p class="card-name">Firdous Ahmad</p>
         <p class="sub">Senior Full-Stack &amp; AI Engineer | Solution Architect</p>
         <div class="pfacts">
@@ -657,40 +662,12 @@ footer{padding-bottom:100px}
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Built trend analysis, entity extraction and sentiment scoring over a large Elasticsearch corpus.</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Rewrote index mappings and shard strategy, cutting dashboard load time by <b>roughly 10×</b>.</li>
         </ul>
-        <div class="tags"><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Elasticsearch</span><span class="tag">AWS</span><span class="tag">Docker</span></div>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">MySQL</span><span class="tag">Elasticsearch</span><span class="tag">OpenAI</span><span class="tag">AWS</span></div>
         <a class="proj-more" href="projects/datalyticx-media-monitoring/">View project details <span aria-hidden="true">→</span></a>
       </div>
       <div class="proj-media">
-        <div class="chrome"><i></i><i></i><i></i><span>datalyticx.ai</span></div>
-        <div class="canvas">
-          <svg viewBox="0 0 420 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Monitoring dashboard">
-            <defs>
-              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFCE55"/><stop offset="1" stop-color="#E07C18"/></linearGradient>
-              <linearGradient id="ar1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A623" stop-opacity=".45"/><stop offset="1" stop-color="#F5A623" stop-opacity="0"/></linearGradient>
-            </defs>
-            <rect x="0" y="0" width="128" height="58" rx="9" fill="currentColor" opacity=".05"/>
-            <rect x="10" y="12" width="46" height="6" rx="3" fill="currentColor" opacity=".25"/>
-            <rect x="10" y="27" width="70" height="16" rx="4" fill="url(#g1)" opacity=".9"/>
-            <rect x="146" y="0" width="128" height="58" rx="9" fill="currentColor" opacity=".05"/>
-            <rect x="156" y="12" width="52" height="6" rx="3" fill="currentColor" opacity=".25"/>
-            <rect x="156" y="27" width="54" height="16" rx="4" fill="#F5A623" opacity=".65"/>
-            <rect x="292" y="0" width="128" height="58" rx="9" fill="currentColor" opacity=".05"/>
-            <rect x="302" y="12" width="40" height="6" rx="3" fill="currentColor" opacity=".25"/>
-            <rect x="302" y="27" width="62" height="16" rx="4" fill="#5FD3C4" opacity=".6"/>
-            <rect x="0" y="72" width="270" height="178" rx="10" fill="currentColor" opacity=".05"/>
-            <path d="M18 208 L58 176 L98 190 L138 142 L178 158 L218 112 L252 128" stroke="url(#g1)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M18 208 L58 176 L98 190 L138 142 L178 158 L218 112 L252 128 L252 236 L18 236 Z" fill="url(#ar1)"/>
-            <circle cx="218" cy="112" r="4.5" fill="#FFCE55"/>
-            <rect x="288" y="72" width="132" height="178" rx="10" fill="currentColor" opacity=".05"/>
-            <rect x="300" y="88" width="60" height="6" rx="3" fill="currentColor" opacity=".22"/>
-            <rect x="300" y="108" width="108" height="9" rx="4.5" fill="#FFCE55" opacity=".85"/>
-            <rect x="300" y="128" width="82" height="9" rx="4.5" fill="#F5A623" opacity=".7"/>
-            <rect x="300" y="148" width="94" height="9" rx="4.5" fill="#5FD3C4" opacity=".55"/>
-            <rect x="300" y="168" width="58" height="9" rx="4.5" fill="currentColor" opacity=".18"/>
-            <rect x="300" y="188" width="72" height="9" rx="4.5" fill="currentColor" opacity=".14"/>
-            <rect x="300" y="208" width="46" height="9" rx="4.5" fill="currentColor" opacity=".1"/>
-          </svg>
-        </div>
+        <div class="chrome"><i></i><i></i><i></i><span>Datalyticx · media monitoring dashboard</span></div>
+        <div class="canvas shotwrap"><a href="projects/datalyticx-media-monitoring/"><img src="screenshots/datalyticx-media-monitoring/thumbs/01-media-monitoring-dashboard.webp" alt="Datalyticx media monitoring dashboard: sources, mention trends, industry and topic charts" width="1200" height="750" loading="lazy" decoding="async"></a></div>
       </div>
     </article>
 
@@ -705,31 +682,12 @@ footer{padding-bottom:100px}
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Delivered workforce forecasting used <b>directly in government policy planning</b>.</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Handled ingestion and normalisation across sources with wildly inconsistent structure.</li>
         </ul>
-        <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Data pipelines</span><span class="tag">AWS</span></div>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">Apify</span><span class="tag">OpenAI</span><span class="tag">Hugging Face</span></div>
         <a class="proj-more" href="projects/labour-market-observatory/">View project details <span aria-hidden="true">→</span></a>
       </div>
       <div class="proj-media">
-        <div class="chrome"><i></i><i></i><i></i><span>airomob.com</span></div>
-        <div class="canvas">
-          <svg viewBox="0 0 420 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Labour market analytics">
-            <defs><linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E07C18" stop-opacity=".35"/><stop offset="1" stop-color="#FFCE55"/></linearGradient></defs>
-            <rect x="0" y="0" width="420" height="34" rx="8" fill="currentColor" opacity=".05"/>
-            <rect x="12" y="13" width="76" height="8" rx="4" fill="currentColor" opacity=".28"/>
-            <rect x="330" y="11" width="78" height="12" rx="6" fill="#F5A623" opacity=".6"/>
-            <rect x="10" y="150" width="30" height="76" rx="5" fill="url(#g2)" opacity=".8"/>
-            <rect x="52" y="120" width="30" height="106" rx="5" fill="url(#g2)" opacity=".85"/>
-            <rect x="94" y="168" width="30" height="58" rx="5" fill="url(#g2)" opacity=".6"/>
-            <rect x="136" y="96" width="30" height="130" rx="5" fill="url(#g2)"/>
-            <rect x="178" y="134" width="30" height="92" rx="5" fill="url(#g2)" opacity=".7"/>
-            <rect x="220" y="110" width="30" height="116" rx="5" fill="url(#g2)" opacity=".9"/>
-            <rect x="268" y="48" width="152" height="178" rx="10" fill="currentColor" opacity=".05"/>
-            <circle cx="344" cy="122" r="46" stroke="#F5A623" stroke-width="12" opacity=".9" fill="none" stroke-dasharray="150 289" stroke-linecap="round" transform="rotate(-90 344 122)"/>
-            <circle cx="344" cy="122" r="46" stroke="#5FD3C4" stroke-width="12" opacity=".65" fill="none" stroke-dasharray="72 289" stroke-dashoffset="-152" stroke-linecap="round" transform="rotate(-90 344 122)"/>
-            <rect x="292" y="186" width="104" height="7" rx="3.5" fill="currentColor" opacity=".2"/>
-            <rect x="292" y="202" width="72" height="7" rx="3.5" fill="currentColor" opacity=".13"/>
-            <rect x="10" y="238" width="240" height="6" rx="3" fill="currentColor" opacity=".1"/>
-          </svg>
-        </div>
+        <div class="chrome"><i></i><i></i><i></i><span>Labour Market Observatory · dashboard</span></div>
+        <div class="canvas shotwrap"><a href="projects/labour-market-observatory/"><img src="screenshots/labour-market-observatory/thumbs/01-lmo-dashboard.webp" alt="Labour Market Observatory dashboard showing job demand, industries, skills and salary charts" width="1200" height="750" loading="lazy" decoding="async"></a></div>
       </div>
     </article>
 
@@ -744,46 +702,12 @@ footer{padding-bottom:100px}
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Built speaker insight and sentiment scoring on top of the transcript layer.</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Tuned the pipeline for multilingual and code-switched audio.</li>
         </ul>
-        <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Speech-to-text</span><span class="tag">OpenAI</span><span class="tag">AWS</span></div>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">MySQL</span><span class="tag">Elasticsearch</span><span class="tag">OpenAI</span><span class="tag">AWS</span></div>
         <a class="proj-more" href="projects/scad-speech-media-intelligence/">View project details <span aria-hidden="true">→</span></a>
       </div>
       <div class="proj-media">
-        <div class="chrome"><i></i><i></i><i></i><span>voice.airomob.com</span></div>
-        <div class="canvas">
-          <svg viewBox="0 0 420 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Speech waveform analytics">
-            <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFCE55"/><stop offset=".5" stop-color="#F5A623"/><stop offset="1" stop-color="#5FD3C4"/></linearGradient></defs>
-            <rect x="0" y="0" width="420" height="112" rx="10" fill="currentColor" opacity=".05"/>
-            <g fill="url(#g3)">
-              <rect x="16" y="50" width="5" height="14" rx="2.5"/><rect x="28" y="40" width="5" height="34" rx="2.5"/>
-              <rect x="40" y="28" width="5" height="58" rx="2.5"/><rect x="52" y="44" width="5" height="26" rx="2.5"/>
-              <rect x="64" y="18" width="5" height="78" rx="2.5"/><rect x="76" y="36" width="5" height="42" rx="2.5"/>
-              <rect x="88" y="48" width="5" height="18" rx="2.5"/><rect x="100" y="24" width="5" height="66" rx="2.5"/>
-              <rect x="112" y="42" width="5" height="30" rx="2.5"/><rect x="124" y="14" width="5" height="86" rx="2.5"/>
-              <rect x="136" y="38" width="5" height="38" rx="2.5"/><rect x="148" y="50" width="5" height="14" rx="2.5"/>
-              <rect x="160" y="30" width="5" height="54" rx="2.5"/><rect x="172" y="44" width="5" height="26" rx="2.5"/>
-              <rect x="184" y="20" width="5" height="74" rx="2.5"/><rect x="196" y="46" width="5" height="22" rx="2.5"/>
-              <rect x="208" y="34" width="5" height="46" rx="2.5"/><rect x="220" y="16" width="5" height="82" rx="2.5"/>
-              <rect x="232" y="42" width="5" height="30" rx="2.5"/><rect x="244" y="52" width="5" height="10" rx="2.5"/>
-              <rect x="256" y="26" width="5" height="62" rx="2.5"/><rect x="268" y="40" width="5" height="34" rx="2.5"/>
-              <rect x="280" y="48" width="5" height="18" rx="2.5"/><rect x="292" y="22" width="5" height="70" rx="2.5"/>
-              <rect x="304" y="44" width="5" height="26" rx="2.5"/><rect x="316" y="32" width="5" height="50" rx="2.5"/>
-              <rect x="328" y="50" width="5" height="14" rx="2.5"/><rect x="340" y="28" width="5" height="58" rx="2.5"/>
-              <rect x="352" y="46" width="5" height="22" rx="2.5"/><rect x="364" y="36" width="5" height="42" rx="2.5"/>
-              <rect x="376" y="50" width="5" height="14" rx="2.5"/><rect x="388" y="40" width="5" height="34" rx="2.5"/>
-            </g>
-            <rect x="0" y="128" width="200" height="122" rx="10" fill="currentColor" opacity=".05"/>
-            <rect x="14" y="146" width="52" height="7" rx="3.5" fill="#5FD3C4" opacity=".8"/>
-            <rect x="14" y="166" width="164" height="7" rx="3.5" fill="currentColor" opacity=".2"/>
-            <rect x="14" y="182" width="140" height="7" rx="3.5" fill="currentColor" opacity=".16"/>
-            <rect x="14" y="206" width="46" height="7" rx="3.5" fill="#F5A623" opacity=".85"/>
-            <rect x="14" y="224" width="152" height="7" rx="3.5" fill="currentColor" opacity=".14"/>
-            <rect x="220" y="128" width="200" height="122" rx="10" fill="currentColor" opacity=".05"/>
-            <rect x="236" y="148" width="68" height="7" rx="3.5" fill="currentColor" opacity=".25"/>
-            <rect x="236" y="170" width="148" height="10" rx="5" fill="#FFCE55" opacity=".85"/>
-            <rect x="236" y="192" width="102" height="10" rx="5" fill="#F5A623" opacity=".7"/>
-            <rect x="236" y="214" width="122" height="10" rx="5" fill="#5FD3C4" opacity=".5"/>
-          </svg>
-        </div>
+        <div class="chrome"><i></i><i></i><i></i><span>SCAD · platform architecture</span></div>
+        <div class="canvas shotwrap"><a href="projects/scad-speech-media-intelligence/"><img class="dg" src="screenshots/scad-speech-media-intelligence/thumbs/01-architecture-flow.webp" alt="SCAD speech and media intelligence platform architecture: tracking, data collection, AI enrichment, storage and dashboards" width="1200" height="750" loading="lazy" decoding="async"></a></div>
       </div>
     </article>
 
@@ -798,41 +722,12 @@ footer{padding-bottom:100px}
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Integrated OpenAI, AWS services and payment gateways into production workflows.</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Replaced manual releases with Docker and GitHub Actions — the team moved to <b>same-day shipping</b>.</li>
         </ul>
-        <div class="tags"><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Prisma</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span></div>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">OpenAI</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span></div>
         <a class="proj-more" href="projects/aifaerp-beyondaio/">View project details <span aria-hidden="true">→</span></a>
       </div>
       <div class="proj-media">
         <div class="chrome"><i></i><i></i><i></i><span>aifaservices.ae</span></div>
-        <div class="canvas">
-          <svg viewBox="0 0 420 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ERP workspace">
-            <rect x="0" y="0" width="92" height="250" rx="10" fill="currentColor" opacity=".05"/>
-            <rect x="12" y="16" width="42" height="8" rx="4" fill="#FFCE55" opacity=".85"/>
-            <rect x="12" y="46" width="66" height="7" rx="3.5" fill="currentColor" opacity=".22"/>
-            <rect x="12" y="66" width="54" height="7" rx="3.5" fill="currentColor" opacity=".16"/>
-            <rect x="12" y="86" width="62" height="7" rx="3.5" fill="currentColor" opacity=".16"/>
-            <rect x="12" y="106" width="48" height="7" rx="3.5" fill="currentColor" opacity=".16"/>
-            <rect x="12" y="126" width="58" height="7" rx="3.5" fill="currentColor" opacity=".16"/>
-            <rect x="106" y="0" width="150" height="72" rx="9" fill="currentColor" opacity=".05"/>
-            <rect x="118" y="16" width="44" height="6" rx="3" fill="currentColor" opacity=".22"/>
-            <rect x="118" y="32" width="86" height="18" rx="4" fill="#F5A623" opacity=".75"/>
-            <rect x="270" y="0" width="150" height="72" rx="9" fill="currentColor" opacity=".05"/>
-            <rect x="282" y="16" width="52" height="6" rx="3" fill="currentColor" opacity=".22"/>
-            <rect x="282" y="32" width="70" height="18" rx="4" fill="#5FD3C4" opacity=".6"/>
-            <rect x="106" y="86" width="314" height="164" rx="9" fill="currentColor" opacity=".05"/>
-            <rect x="120" y="104" width="286" height="9" rx="4" fill="currentColor" opacity=".2"/>
-            <rect x="120" y="128" width="120" height="8" rx="4" fill="currentColor" opacity=".14"/>
-            <rect x="260" y="128" width="60" height="8" rx="4" fill="#FFCE55" opacity=".7"/>
-            <rect x="340" y="128" width="66" height="8" rx="4" fill="currentColor" opacity=".12"/>
-            <rect x="120" y="154" width="150" height="8" rx="4" fill="currentColor" opacity=".14"/>
-            <rect x="290" y="154" width="60" height="8" rx="4" fill="#5FD3C4" opacity=".5"/>
-            <rect x="366" y="154" width="40" height="8" rx="4" fill="currentColor" opacity=".12"/>
-            <rect x="120" y="180" width="132" height="8" rx="4" fill="currentColor" opacity=".14"/>
-            <rect x="272" y="180" width="60" height="8" rx="4" fill="#F5A623" opacity=".6"/>
-            <rect x="352" y="180" width="54" height="8" rx="4" fill="currentColor" opacity=".12"/>
-            <rect x="120" y="206" width="164" height="8" rx="4" fill="currentColor" opacity=".1"/>
-            <rect x="304" y="206" width="102" height="8" rx="4" fill="currentColor" opacity=".08"/>
-          </svg>
-        </div>
+        <div class="canvas shotwrap"><a href="projects/aifaerp-beyondaio/"><img src="screenshots/aifaerp-beyondaio/thumbs/01-aifaerp-dashboard.webp" alt="AifaERP dashboard with CRM, task management, finance and HR modules" width="1200" height="750" loading="lazy" decoding="async"></a></div>
       </div>
     </article>
   </div>
@@ -972,9 +867,9 @@ footer{padding-bottom:100px}
       <h2 class="h2" style="font-size:clamp(1.6rem,3vw,2.1rem)">Spoken on the job</h2>
     </div>
     <div class="langs rv">
-      <article class="lang"><div class="yr">Professional</div><h3>English</h3><p>Professional working proficiency for clients and distributed teams.</p></article>
       <article class="lang"><div class="yr">Native</div><h3>Urdu</h3><p>The language I work in at home and with local teams.</p></article>
       <article class="lang"><div class="yr">Native</div><h3>Saraiki</h3><p>Native proficiency, alongside Urdu.</p></article>
+      <article class="lang"><div class="yr">Professional</div><h3>English</h3><p>Professional working proficiency for clients and distributed teams.</p></article>
       <article class="lang"><div class="yr">Professional</div><h3>Punjabi</h3><p>Professional working proficiency.</p></article>
     </div>
   </div>

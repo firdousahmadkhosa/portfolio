@@ -51,13 +51,20 @@ const illustration = kind => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0
 <rect width="1200" height="750" fill="#0B121D"/><g transform="translate(33 37.5) scale(2.7)">${shapes[kind]}</g></svg>`;
 
 /* ---------- images per project: real screenshots win, illustrations otherwise ---------- */
+const humanize = f => f.replace(/\.[^.]+$/, '').replace(/^\d+[-_ ]*/, '').replace(/[-_]+/g, ' ').trim();
+const cap1 = t => t.charAt(0).toUpperCase() + t.slice(1);
 function imagesFor(p, up) {
   const dir = path.join(ROOT, 'screenshots', p.slug);
   const real = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => /\.(png|jpe?g|webp)$/i.test(f)).sort() : [];
-  if (real.length) return { real: true, list: real.map((f, i) => ({ src: `${up}screenshots/${p.slug}/${f}`, alt: `${p.title}: screenshot ${i + 1}` })) };
+  if (real.length) return { real: true, list: real.map(f => {
+    const caption = cap1(humanize(f)), thumb = fs.existsSync(path.join(dir, 'thumbs', f));
+    return { src: `${up}screenshots/${p.slug}/${thumb ? 'thumbs/' : ''}${f}`, full: `${up}screenshots/${p.slug}/${f}`,
+             alt: `${p.title}: ${caption.toLowerCase()}`, caption, dg: /flow|architecture/i.test(f) };
+  }) };
   return { real: false, list: p.mockups.map((k, i) => {
     write(`images/projects/${p.slug}/${i + 1}.svg`, illustration(k));
-    return { src: `${up}images/projects/${p.slug}/${i + 1}.svg`, alt: `${p.title}: simplified interface illustration ${i + 1}` };
+    const src = `${up}images/projects/${p.slug}/${i + 1}.svg`;
+    return { src, full: src, alt: `${p.title}: simplified interface illustration ${i + 1}`, caption: `Interface illustration ${i + 1}`, dg: false };
   }) };
 }
 
@@ -91,16 +98,17 @@ const bar = up => `<body>
 const foot = up => `<footer><a href="${up || './'}">Home</a><a href="${up}projects/">Projects</a><a href="${up}legal.html">Legal</a><a href="${up}Firdous_Ahmad_Resume.pdf">CV</a><a href="mailto:${EMAIL}">Email</a>
 <p style="margin-top:10px">© 2026 Firdous Ahmad · Senior Full-Stack &amp; AI Engineer · Lahore, Pakistan</p></footer></body></html>`;
 const crumbsLd = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) });
-const card = (p, up, img) => `<a class="pc" href="${up}projects/${p.slug}/" data-kind="${p.kind}"><img src="${img}" alt="${esc(p.title)}: preview" width="1200" height="750" loading="lazy" decoding="async"><div class="in"><span class="k">${esc(p.kindLabel)}</span><h2>${esc(p.short)}</h2><p>${esc(p.summary)}</p><span class="c">${esc(p.client)}</span><span class="go">View project →</span></div></a>`;
+const card = (p, up, img) => `<a class="pc" href="${up}projects/${p.slug}/" data-kind="${p.kind}"><img class="${/flow|architecture/i.test(img) ? 'dg' : ''}" src="${img}" alt="${esc(p.title)}: preview" width="1200" height="750" loading="lazy" decoding="async"><div class="in"><span class="k">${esc(p.kindLabel)}</span><h2>${esc(p.short)}</h2><p>${esc(p.summary)}</p><span class="c">${esc(p.client)}</span><span class="go">View project →</span></div></a>`;
 
 /* ---------- project pages ---------- */
 for (const p of projects) {
   const up = '../../', url = `${SITE}/projects/${p.slug}/`, imgs = imagesFor(p, up);
   const [first, ...rest] = imgs.list;
-  const gallery = `<div class="gallery"><a class="gal-main" href="${first.src}" target="_blank" rel="noopener"><img src="${first.src}" alt="${esc(first.alt)}" width="1200" height="750" fetchpriority="high" decoding="async"></a>
-${rest.length ? `<div class="film">${rest.map(r => `<a href="${r.src}" target="_blank" rel="noopener"><img src="${r.src}" alt="${esc(r.alt)}" width="1200" height="750" loading="lazy" decoding="async"></a>`).join('')}</div>` : ''}
+  const fig = (im, cls, extra) => `<figure class="${cls}"><a href="${im.full}" target="_blank" rel="noopener"><img${im.dg ? ' class="dg"' : ''} src="${im.src}" alt="${esc(im.alt)}" width="1200" height="750"${extra}></a><figcaption>${esc(im.caption)}</figcaption></figure>`;
+  const gallery = `<div class="gallery">${fig(first, 'gal-main', ' fetchpriority="high" decoding="async"')}
+${rest.length ? `<div class="film">${rest.map(r => fig(r, 'tile', ' loading="lazy" decoding="async"')).join('')}</div>` : ''}
 ${imgs.real ? '' : '<p class="gal-note">Simplified illustrations of the kind of interface involved. They are not screenshots of the client’s system.</p>'}</div>`;
-  const related = p.related.map(s => bySlug[s]).filter(Boolean).map(r => card(r, up, `${up}images/projects/${r.slug}/1.svg`)).join('');
+  const related = p.related.map(s => bySlug[s]).filter(Boolean).map(r => card(r, up, imagesFor(r, up).list[0].src)).join('');
   const html = head({ title: `${p.title} | Firdous Ahmad`, desc: p.metaDescription, url, up,
       ld: { '@context': 'https://schema.org', '@graph': [
         crumbsLd([['Home', `${SITE}/`], ['Projects', `${SITE}/projects/`], [p.short, url]]),
@@ -117,6 +125,7 @@ ${gallery}
 <div class="body">
 <h2>Overview</h2>
 ${p.paragraphs.map(t => `<p>${esc(t)}</p>`).join('\n')}
+${p.flow ? `<h2>How it fits together</h2>\n<ol class="flow">${p.flow.map(t => `<li>${esc(t)}</li>`).join('')}</ol>` : ''}
 <h2>What I did</h2>
 <ul class="hl">${p.highlights.map(h => `<li>${esc(h)}</li>`).join('')}</ul>
 <h2>Stack and focus</h2>
@@ -138,7 +147,7 @@ ${p.paragraphs.map(t => `<p>${esc(t)}</p>`).join('\n')}
 /* ---------- projects index ---------- */
 {
   const up = '../', url = `${SITE}/projects/`;
-  const kinds = [['all', 'All'], ['analytics', 'AI and analytics'], ['saas', 'Enterprise SaaS'], ['backend', 'Backend and APIs']];
+  const kinds = [['all', 'All'], ['analytics', 'AI and analytics'], ['saas', 'SaaS and e-commerce'], ['backend', 'Backend and APIs']];
   const html = head({ title: 'Projects | Firdous Ahmad, senior full-stack and AI engineer', url, up,
       desc: 'Projects by Firdous Ahmad: multi-tenant analytics, AI speech intelligence, ERP and SaaS platforms, and backend APIs for government and enterprise clients.',
       ld: { '@context': 'https://schema.org', '@graph': [

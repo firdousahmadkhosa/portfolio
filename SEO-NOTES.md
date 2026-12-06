@@ -1,41 +1,36 @@
-# SEO notes: Firdous Ahmad portfolio (v6, live at https://firdousahmadkhosa.github.io)
+# SEO notes: Firdous Ahmad portfolio (v7, live at https://firdousahmadkhosa.github.io)
 
 ## Deploy
-Upload the CONTENTS of the `seo-site` folder to the root of the `firdousahmadkhosa.github.io` repo (replace existing files).
-Keep `logo.jpeg` next to index.html (it was not in the files I received; the avatar shows "FA" until it is there).
-You do not need to upload the `tools/` folder, but it is harmless; keep it locally so you can rebuild the project pages.
+Upload the CONTENTS of the `seo-site` folder to the root of the `firdousahmadkhosa.github.io` repo and replace existing files.
+Your original screenshots and diagrams are NOT in this package (see "Privacy edits"). The portrait is now `firdous-ahmad.jpg`; the old `logo.jpeg` can be deleted from the repo.
 
-## What changed in v6
-- **Domain fixed.** Canonical, share-image, structured-data and sitemap URLs now point at `https://firdousahmadkhosa.github.io/` (they pointed at the old `/portfolio/` path).
-- **robots.txt and sitemap.xml now work.** The site is at the host root, so Google reads both. The sitemap lists 11 URLs: home, projects index, legal page and 8 project pages.
-- **Projects section**: `/projects/` (filterable list) and one page per project at `/projects/<name>/`, each with a title, description, breadcrumbs, gallery of images, role, highlights and related projects.
-  Your home-page project cards and nav now link to them.
-- **legal.html** replaces the small privacy page (privacy.html now just redirects to it). It covers client-work, copyright, trademarks, terms, privacy and takedown requests.
-- Fixed a JavaScript trap: adding a non-# link to the nav would have broken the scroll-highlight code and everything after it.
+## What changed in v7
+- **Real project images** replace the abstract drawings, on the home page and on every project page: dashboards, your six architecture flow diagrams, and Social Pulse.
+  Each image has a caption and descriptive alt text. Thumbnails load first (fast); clicking opens the full image. Diagrams are always shown whole, never cropped.
+- **"How it fits together"** section on six project pages, written from your architecture diagrams.
+- **New project page: IGNITE Console** (e-commerce). Nine project pages in total; the sitemap lists 12 URLs.
+- **Technology tags now match your diagrams.** AifaERP also gains the embeddable AI chatbot and voice agent, and the Shopify and social integrations shown in its diagram.
+- **Portrait** in the hero card and in the Person structured data (`image`).
 
-## Search Console (do now: the property for the old /portfolio/ URL does not cover the new address)
-1. Add a URL-prefix property `https://firdousahmadkhosa.github.io/` and verify it (HTML tag in index.html's `<head>`, or upload the HTML file Google gives you to the repo root).
-2. Submit `https://firdousahmadkhosa.github.io/sitemap.xml`.
-3. URL Inspection, then Request indexing for the home page and `/projects/`.
-4. If an old `portfolio` repo still has Pages enabled, disable Pages there so Google does not see two copies of your site.
+## Privacy edits I made to your screenshots (the originals are untouched on your computer)
+- Staff names and scores removed: Sohar survey dashboard cropped above the "Top Performing Employee" cards; IntelliPulse survey dashboard cropped above its employee list.
+- Monitoring dashboard cropped above "Top Posts by Engagement" (names, photos and text of people's posts).
+- Aifa ERP: the Customer Name column of the task table is blurred.
+- Not edited, so decide yourself: the Airomob call-analytics dashboard (real call volumes and government-entity names), the LMO dashboard, and the government emblem on the LMO flow diagram's header.
+  Confirm each client has cleared public use. Remove or crop anything they have not.
 
-## Project pages: how to make them strong (this is where most of the SEO value is)
-The 8 pages are built only from facts in your CV, so they are short. Short pages rank weakly. For each project add detail only you know and rerun the build:
-- the problem and constraints, your decisions and the alternatives you rejected, how you measured results (for example the roughly 10x dashboard load-time improvement),
-- real screenshots or diagrams. **Check you are allowed to show client work and name the client** (government and bank work is often under NDA); blur or omit anything private.
+## Please verify (the site now says what your diagrams say)
+- **Database mismatch with your CV.** Your CV lists PostgreSQL for the Datalyticx platform, but your diagrams show MySQL with Prisma (Datalyticx, SCAD), MongoDB (LMO) and PostgreSQL (BeyondAIO / AifaERP). The site follows the diagrams. Update the CV and LinkedIn to match, or tell me if a diagram is wrong.
+- **Client naming.** The LMO dashboard footer reads "Statistics Centre Abu Dhabi (SCAD)", but the site and CV credit the Department of Government Enablement. Make sure the client is named correctly.
+- **Social Pulse** (Airomob) is shown on the Datalyticx media-monitoring page. Tell me if it belongs to a different project.
+- Anything on the pages written from a diagram (AI chatbot and voice agent, Shopify integration, the data-flow steps) should reflect work you actually did.
 
-How to edit:
-1. Open `tools/projects.json`. Each project has `paragraphs`, `highlights`, `tags`, `summary`, `metaDescription` (keep it 160 characters or fewer). Add paragraphs freely.
-2. For real screenshots, put png/jpg/webp files in `screenshots/<project-name>/` (for example `screenshots/datalyticx-media-monitoring/01-dashboard.png`). Files are used in filename order and replace the illustrations for that project.
-3. From the site root run `node tools/build-projects.mjs`. It regenerates every project page, the index, `sitemap.xml` and `robots.txt`.
-4. Commit and push.
-Until you add screenshots, pages show simplified illustrations with a small note saying they are not real screenshots. That note is intentional and honest.
+## Adding or replacing images later
+1. Put an image in `screenshots/<project-name>/`, named like `01-dashboard.webp`. The text after the number becomes the caption and alt text. Files whose name contains "flow" or "architecture" are shown whole.
+2. Optional but recommended: add a 1200x750 version of the same file name in `screenshots/<project-name>/thumbs/` for faster loading.
+3. Run `node tools/build-projects.mjs`, then commit and push.
+Crop or blur anything personal or confidential first.
 
-## Please verify
-- **Stacks on the pages** come from your CV. Your home-page cards were written earlier and list a few extras your CV does not tie to those projects (OpenAI on SCAD; React, Node.js and PostgreSQL on Labour Market Observatory). Confirm them or tell me to align the home cards.
-- **Naming clients**: Department of Government Enablement, Sohar International Bank, Airomob. Confirm you may name them publicly.
-- Email: the site uses firdouskhosa@gmail.com but your CV PDF lists firdous.ahmad.dev@gmail.com. Use one everywhere. Dates and languages on the CV also differ from the site.
-- "Replies within 24 hours" and the FAQ pricing answer are commitments; edit them to match reality.
-
-## Keyword targets (HYPOTHESES: validate in Search Console after a few weeks)
-firdous ahmad · full stack developer lahore / pakistan · remote full stack developer · full stack developer willing to relocate · MERN / PERN developer · multi-tenant saas developer · elasticsearch developer · RAG / LLM developer.
+## Search Console
+Add the URL-prefix property `https://firdousahmadkhosa.github.io/`, verify it, submit `https://firdousahmadkhosa.github.io/sitemap.xml`, then request indexing for the home page, `/projects/` and a few project pages.
+Project pages are still short; the strongest upgrade is adding what only you know (problems, decisions, measured results) in `tools/projects.json`.
